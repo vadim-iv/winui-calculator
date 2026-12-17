@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Page
+    x:Class="Calculator.Pages.ExpressionPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Calculator.Pages"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    NavigationCacheMode="Required">
+
+    <Page.Resources>
+
+        <Style x:Key="ExpressionButtonStyle"
+           TargetType="Button">
+
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="FontWeight" Value="Medium" />
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="HorizontalAlignment" Value="Stretch" />
+
+        </Style>
+
+        <Style x:Key="CalculateButtonStyle"
+           TargetType="Button"
+           BasedOn="{StaticResource AccentButtonStyle}">
+            
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="FontWeight" Value="Medium" />
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="HorizontalAlignment" Value="Stretch" />
+
+        </Style>
+
+        <Style 
+            x:Key="ResultSuccessStyle"
+            TargetType="TextBlock">
+
+            <Setter Property="FontSize" Value="32" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+            <Setter Property="Foreground" Value="{ThemeResource AppAccentBrush}" />
+
+        </Style>
+
+        <Style 
+            x:Key="ResultErrorStyle"
+            TargetType="TextBlock">
+
+            <Setter Property="FontSize" Value="18" />
+            <Setter Property="FontWeight" Value="Medium" />
+            <Setter Property="TextWrapping" Value="Wrap" />
+            <Setter Property="Foreground" Value="{ThemeResource AppErrorBrush}" />
+
+        </Style>
+
+    </Page.Resources>
+
+    <StackPanel
+    Padding="4"
+    Spacing="8"
+    MaxWidth="340"
+    HorizontalAlignment="Stretch"
+    VerticalAlignment="Top"
+>
+
+        <TextBox
+        x:Name="ExpressionInput"
+        Header="Expression"
+        PlaceholderText="e.g. 3.65 * 0.25"
+    />
+
+        <Border 
+        Background="{ThemeResource AppSurfaceBrush}"
+        BorderBrush="{ThemeResource AppBorderBrush}"
+        BorderThickness="1"
+        CornerRadius="12"
+        Padding="12"
+    >
+            <StackPanel Spacing="4">
+                <TextBlock 
+                    Text="Result"
+                    Foreground="{ThemeResource AppMutedForegroundBrush}"
+                />
+
+                <Grid MinHeight="44">
+                    <TextBlock
+                        x:Name="ResultText"
+                        Text="0"
+                        VerticalAlignment="Center"
+                        Style="{StaticResource ResultSuccessStyle}" />
+                </Grid>
+            </StackPanel>
+        </Border>
+
+        <Grid ColumnSpacing="4">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="2*" />
+            </Grid.ColumnDefinitions>
+
+            <Button 
+            Grid.Column="0"
+            Content="Clear"
+            HorizontalAlignment="Stretch"
+            Click="Clear_Click"
+            Style="{StaticResource ExpressionButtonStyle}"
+        />
+
+            <Button 
+            Grid.Column="1"
+            Content="Calculate"
+            HorizontalAlignment="Stretch"
+            Style="{StaticResource CalculateButtonStyle}"
+            Click="Calculate_Click"
+        />
+        </Grid>
+    </StackPanel>
+</Page>

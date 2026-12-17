@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <ResourceDictionary.ThemeDictionaries>
+
+        <ResourceDictionary x:Key="Default">
+
+            <!-- Standard Button -->
+
+            <StaticResource x:Key="ButtonBackground"
+                            ResourceKey="AppSurfaceBrush" />
+
+            <StaticResource x:Key="ButtonBackgroundPointerOver"
+                            ResourceKey="AppHoverBrush" />
+
+            <StaticResource x:Key="ButtonBackgroundPressed"
+                            ResourceKey="AppPressedBrush" />
+
+            <StaticResource x:Key="ButtonForeground"
+                            ResourceKey="AppForegroundBrush" />
+
+            <StaticResource x:Key="ButtonForegroundPointerOver"
+                            ResourceKey="AppForegroundBrush" />
+
+            <StaticResource x:Key="ButtonForegroundPressed"
+                            ResourceKey="AppForegroundBrush" />
+
+            <StaticResource x:Key="ButtonBorderBrush"
+                            ResourceKey="AppBorderBrush" />
+
+            <StaticResource x:Key="ButtonBorderBrushPointerOver"
+                            ResourceKey="AppBorderBrush" />
+
+            <StaticResource x:Key="ButtonBorderBrushPressed"
+                            ResourceKey="AppBorderBrush" />
+
+
+            <!-- Accent Button -->
+
+            <StaticResource x:Key="AccentButtonBackground"
+                            ResourceKey="AppAccentBrush" />
+
+            <StaticResource x:Key="AccentButtonBackgroundPointerOver"
+                            ResourceKey="AppAccentHoverBrush" />
+
+            <StaticResource x:Key="AccentButtonBackgroundPressed"
+                            ResourceKey="AppAccentPressedBrush" />
+
+            <StaticResource x:Key="AccentButtonForeground"
+                            ResourceKey="AppAccentForegroundBrush" />
+
+            <StaticResource x:Key="AccentButtonForegroundPointerOver"
+                            ResourceKey="AppAccentForegroundBrush" />
+
+            <StaticResource x:Key="AccentButtonForegroundPressed"
+                            ResourceKey="AppAccentForegroundBrush" />
+
+            <SolidColorBrush x:Key="AccentButtonBorderBrush"
+                             Color="Transparent" />
+
+            <SolidColorBrush x:Key="AccentButtonBorderBrushPointerOver"
+                             Color="Transparent" />
+
+            <SolidColorBrush x:Key="AccentButtonBorderBrushPressed"
+                             Color="Transparent" />
+
+
+            <!-- TextBox -->
+
+            <StaticResource x:Key="TextControlBackground"
+                            ResourceKey="AppSurfaceBrush" />
+
+            <StaticResource x:Key="TextControlBackgroundPointerOver"
+                            ResourceKey="AppSurfaceBrush" />
+
+            <StaticResource x:Key="TextControlBackgroundFocused"
+                            ResourceKey="AppSurfaceBrush" />
+
+            <StaticResource x:Key="TextControlBorderBrush"
+                            ResourceKey="AppBorderBrush" />
+
+            <StaticResource x:Key="TextControlBorderBrushPointerOver"
+                            ResourceKey="AppMutedForegroundBrush" />
+
+            <StaticResource x:Key="TextControlBorderBrushFocused"
+                            ResourceKey="AppMutedForegroundBrush" />
+
+            <StaticResource x:Key="TextControlForeground"
+                            ResourceKey="AppForegroundBrush" />
+
+            <StaticResource x:Key="TextControlForegroundPointerOver"
+                            ResourceKey="AppForegroundBrush" />
+
+            <StaticResource x:Key="TextControlForegroundFocused"
+                            ResourceKey="AppForegroundBrush" />
+
+        </ResourceDictionary>
+
+        <ResourceDictionary x:Key="HighContrast" />
+
+    </ResourceDictionary.ThemeDictionaries>
+    
+</ResourceDictionary>
